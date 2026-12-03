@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Survival Guide</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>Campus Survival Guide</h1>
+        <p>A website made by students for first-year students</p>
+
+        <nav>
+            <a href="#announcements">Announcements</a>
+            <a href="#bring">What to Bring</a>
+            <a href="#locations">College Locations</a>
+            <a href="#canteen">Canteen</a>
+            <a href="#library">Library</a>
+            <a href="#transport">Transport</a>
+            <a href="#contacts">Contacts</a>
+            <a href="#checklist">Checklist</a>
+            <a href="#lab">Computer Lab</a>
+            <a href="#exam">Exam Tips</a>
+            <a href="#lostfound">Lost and Found</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Search Campus Survival Guide...">
+    </div>
+
+    <!-- THEME BUTTON -->
+    <button id="themeButton">Dark Theme</button>
+
+    <main>
+
+        <!-- ANNOUNCEMENTS -->
+        <section id="announcements">
+            <h2>Announcements</h2>
+
+            <div id="announcementList">
+            <div class="announcement">
+                <h3>Welcome First-Year Students!</h3>
+                <p class="announcement-date">Posted: 6 October 2026</p>
+                <p>
+                    Welcome to the college! Explore the Campus Survival
+                    Guide to understand important locations, facilities,
+                    rules and useful information.
+                </p>
+            </div>
+
+            <div class="announcement">
+                <h3>Important College Notice</h3>
+                <p class="announcement-date">Posted: 6 October 2026</p>
+                <p>
+                    Students are advised to regularly check the official
+                    college notice board for important academic updates,
+                    examination notices and events.
+                </p>
+            </div>
+
+            <div class="announcement">
+                <h3>Library Reminder</h3>
+                <p class="announcement-date">Posted: 6 October 2026</p>
+                <p>
+                    Students should carry their library card while
+                    borrowing books and maintain silence inside the library.
+                </p>
+            </div>
+            </div>
+        </section>
+
+        <!-- WHAT TO BRING -->
+        <section id="bring">
+            <h2>What to Bring</h2>
+            <ul>
+                <li>College ID Card</li>
+                <li>Notebooks and stationery</li>
+                <li>College uniform, if required</li>
+                <li>Practical records</li>
+                <li>Water bottle</li>
+                <li>Calculator for required subjects</li>
+                <li>Important documents</li>
+            </ul>
+        </section>
+
+        <!-- COLLEGE LOCATIONS -->
+        <section id="locations">
+            <h2>Important College Locations</h2>
+
+            <table>
+                <tr>
+                    <th>Location</th>
+                    <th>Purpose</th>
+                    <th>Timings</th>
+                    <th>Where?</th>
+                </tr>
+
+                <tr>
+                    <td>Administrative Office</td>
+                    <td>College-related documents and enquiries</td>
+                    <td>10:00 AM - 5:00 PM</td>
+                    <td>Main Building</td>
+                </tr>
+
+                <tr>
+                    <td>Department Office</td>
+                    <td>Department-related information</td>
+                    <td>10:00 AM - 6:00 PM</td>
+                    <td>Department Office</td>
+                </tr>
+
+                <tr>
+                    <td>Classrooms</td>
+                    <td>Lectures and academic activities</td>
+                    <td>11:00 AM - 6:00 PM</td>
+                    <td>Academic Block</td>
+                </tr>
+
+                <tr>
+                    <td>Computer Lab</td>
+                    <td>Programming and practical work</td>
+                    <td>11:00 AM - 6:00 PM</td>
+                    <td>Computer Lab</td>
+                </tr>
+
+                <tr>
+                    <td>Library</td>
+                    <td>Books and study resources</td>
+                    <td>7:00 AM - 11:00 PM</td>
+                    <td>Library Building</td>
+                </tr>
+
+                <tr>
+                    <td>Canteen</td>
+                    <td>Food and refreshments</td>
+                    <td>8:00 AM - 6:00 PM</td>
+                    <td>Near Main Building</td>
+                </tr>
+            </table>
+
+            <h3>Campus Map</h3>
+            <p>Use the map below to locate the college campus.</p>
+
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=Shri%20Sant%20Gajanan%20Maharaj%20College%20of%20Engineering&output=embed"
+                    loading="lazy" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- OFFICE STATUS -->
+        <section id="officeStatus">
+            <h2>Office Status</h2>
+            <p>
+                The status below is automatically updated according to
+                the displayed office timings.
+            </p>
+
+            <div class="status-box">
+                <span class="status-name">Administrative Office</span>
+                <span id="adminStatus" class="status">Checking...</span>
+            </div>
+
+            <div class="status-box">
+                <span class="status-name">Department Office</span>
+                <span id="departmentStatus" class="status">Checking...</span>
+            </div>
+        </section>
+
+        <!-- CANTEEN -->
+        <section id="canteen">
+            <h2>Canteen Guide</h2>
+
+            <div class="status-box">
+                <span class="status-name">Canteen Status</span>
+                <span id="canteenStatus" class="status">Checking...</span>
+            </div>
+
+            <p>
+                The college canteen is a convenient place for students
+                to have food and refreshments.
+            </p>
+
+            <h3>Things to Remember</h3>
+            <ul>
+                <li>Keep the canteen clean.</li>
+                <li>Stand in the queue while ordering.</li>
+                <li>Carry your college ID if required.</li>
+                <li>Avoid wasting food.</li>
+                <li>Follow the canteen timings.</li>
+            </ul>
+
+            <h3>Common Food Options</h3>
+            <ul>
+                <li>Tea and Coffee</li>
+                <li>Sandwiches</li>
+                <li>Snacks</li>
+                <li>Lunch Items</li>
+                <li>Cold Drinks and Juice</li>
+            </ul>
+        </section>
+
+        <!-- LIBRARY -->
+        <section id="library">
+            <h2>Library Guide</h2>
+
+            <div class="status-box">
+                <span class="status-name">Library Status</span>
+                <span id="libraryStatus" class="status">Checking...</span>
+            </div>
+
+            <p>
+                The library provides books, reference materials and a
+                quiet place for study.
+            </p>
+
+            <h3>Library Rules</h3>
+            <ol>
+                <li>Carry your library card.</li>
+                <li>Maintain silence.</li>
+                <li>Keep books safely.</li>
+                <li>Return books before the due date.</li>
+                <li>Do not damage library books.</li>
+                <li>Follow the library timings.</li>
+            </ol>
+        </section>
+
+        <!-- TRANSPORT -->
+        <section id="transport">
+            <h2>Transport Information</h2>
+
+            <h3>College Bus</h3>
+            <p>
+                Students can use college buses according to the
+                available routes and schedules.
+            </p>
+
+            <h3>Transport Tips</h3>
+            <ul>
+                <li>Check your bus route before travelling.</li>
+                <li>Reach the bus stop on time.</li>
+                <li>Carry your college ID.</li>
+                <li>Follow transport rules.</li>
+                <li>Keep emergency contact numbers with you.</li>
+            </ul>
+        </section>
+
+        <!-- CONTACTS -->
+        <section id="contacts">
+            <h2>Important Contacts</h2>
+            <p>Click on the number to call directly.</p>
+
+            <table>
+                <tr>
+                    <th>Contact</th>
+                    <th>Purpose</th>
+                    <th>Contact Number</th>
+                </tr>
+
+                <tr>
+                    <td>College Office</td>
+                    <td>General Enquiries</td>
+                    <td>
+                        <a href="tel:+919999999999">9999999999</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Department Office</td>
+                    <td>Department Enquiries</td>
+                    <td>
+                        <a href="tel:+919888888888">9888888888</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Transport Office</td>
+                    <td>Bus Information</td>
+                    <td>
+                        <a href="tel:+919777777777">9777777777</a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Security Office</td>
+                    <td>Emergency Assistance</td>
+                    <td>
+                        <a href="tel:+919666666666">9666666666</a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CHECKLIST -->
+        <section id="checklist">
+            <h2>First Week Checklist</h2>
+
+            <p>Complete these tasks during your first week:</p>
+
+            <div id="progressBox">
+                Progress:
+                <span id="progress">0%</span>
+            </div>
+
+            <form>
+                <input type="checkbox" id="idcard">
+                <label for="idcard">Collect your College ID Card</label>
+                <br><br>
+
+                <input type="checkbox" id="timetable">
+                <label for="timetable">Check your class timetable</label>
+                <br><br>
+
+                <input type="checkbox" id="classroom">
+                <label for="classroom">Find your classroom</label>
+                <br><br>
+
+                <input type="checkbox" id="librarycard">
+                <label for="librarycard">Get your Library Card</label>
+                <br><br>
+
+                <input type="checkbox" id="bus">
+                <label for="bus">Check your transport/bus route</label>
+                <br><br>
+
+                <input type="checkbox" id="canteenCheck">
+                <label for="canteenCheck">Explore the college canteen</label>
+                <br><br>
+
+                <input type="checkbox" id="labCheck">
+                <label for="labCheck">Locate your Computer Lab</label>
+                <br><br>
+
+                <input type="checkbox" id="contactsCheck">
+                <label for="contactsCheck">Save important college contacts</label>
+            </form>
+
+            <br>
+
+            <button id="resetChecklistButton">Reset Checklist</button>
+        </section>
+
+        <!-- DO'S AND DON'TS -->
+        <section id="dos-donts">
+            <h2>Do's and Don'ts for Freshers</h2>
+
+            <h3>Do's</h3>
+            <ul>
+                <li>Attend lectures regularly.</li>
+                <li>Respect teachers, staff and classmates.</li>
+                <li>Keep your ID card with you.</li>
+                <li>Ask questions when you need help.</li>
+                <li>Maintain cleanliness on campus.</li>
+                <li>Participate in useful college activities.</li>
+            </ul>
+
+            <h3>Don'ts</h3>
+            <ul>
+                <li>Don't damage college property.</li>
+                <li>Don't ignore college rules.</li>
+                <li>Don't disturb lectures.</li>
+                <li>Don't share your passwords with others.</li>
+                <li>Don't waste food or water.</li>
+                <li>Don't be afraid to ask for help.</li>
+            </ul>
+        </section>
+
+        <!-- COMPUTER LAB -->
+        <section id="lab">
+            <h2>Computer Lab Rules</h2>
+
+            <ol>
+                <li>Enter the laboratory with permission.</li>
+                <li>Carry your practical notebook.</li>
+                <li>Handle computers carefully.</li>
+                <li>Do not change system settings.</li>
+                <li>Do not install unauthorized software.</li>
+                <li>Do not eat or drink inside the laboratory.</li>
+                <li>Log out after completing your work.</li>
+                <li>Keep your workstation clean.</li>
+            </ol>
+        </section>
+
+        <!-- EXAM TIPS -->
+        <section id="exam">
+            <h2>Exam Tips</h2>
+
+            <ul>
+                <li>Start preparing early.</li>
+                <li>Attend lectures regularly.</li>
+                <li>Make short notes for revision.</li>
+                <li>Practice previous question papers.</li>
+                <li>Understand concepts instead of only memorizing.</li>
+                <li>Manage your time during the exam.</li>
+                <li>Read every question carefully.</li>
+                <li>Revise your answers before submitting.</li>
+            </ul>
+        </section>
+
+        <!-- LOST AND FOUND -->
+        <section id="lostfound">
+            <h2>Lost and Found</h2>
+
+            <p>An item was found on the campus.</p>
+
+            <p>
+                If it belongs to you, please fill out the form given below
+                and contact the given number.
+            </p>
+
+            <p>
+                <strong>Contact Number:</strong>
+                <a href="tel:+919999999999">9999999999</a>
+            </p>
+
+            <form id="lostFoundForm">
+
+                <label for="studentName">Name</label>
+                <input type="text" id="studentName" placeholder="Enter your full name" required>
+
+                <label for="studentClass">Class</label>
+                <input type="text" id="studentClass" placeholder="Enter your class" required>
+
+                <label for="foundItem">
+                    What item was found on the campus?
+                </label>
+
+                <input type="text" id="foundItem" placeholder="Enter the item name" required>
+
+                <label for="description">Item Description</label>
+
+                <textarea id="description" rows="4" placeholder="Describe the item or any identifying details" required></textarea>
+
+                <label for="phone">Contact Number</label>
+
+                <input type="tel" id="phone" placeholder="Enter your 10-digit contact number" pattern="[0-9]{10}"
+                    required>
+
+                <label for="photo">
+                    Upload Photo of Found Item
+                </label>
+
+                <input type="file" id="photo" name="photo" accept="image/jpeg,image/png,image/gif,image/webp">
+
+                <img id="photoPreview" alt="Uploaded item preview">
+
+                <button type="submit" id="submitBtn">Submit Form</button>
+
+                <div id="formMessage"></div>
+
+            </form>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <h2>Freshers' FAQ</h2>
+
+            <details>
+                <summary>
+                    What should I do if I cannot find my classroom?
+                </summary>
+                <p>
+                    Check the department notice board or ask the department office.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    What should I do if I forget my college ID card?
+                </summary>
+                <p>
+                    Contact the college administration office for ID card information.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    How can I borrow books from the library?
+                </summary>
+                <p>
+                    Use your library card and follow the library's
+                    book-issue procedure.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    What should I do if I miss a lecture?
+                </summary>
+                <p>
+                    Contact your classmates and check with the concerned
+                    teacher for missed work.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    What should I do if I am late for college?
+                </summary>
+                <p>
+                    Contact the transport office or check the official
+                    transport notice.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    Whom should I contact during an emergency?
+                </summary>
+                <p>
+                    Contact the college security office or the appropriate
+                    college authority.
+                </p>
+            </details>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Campus Survival Guide</h3>
+
+        <p>
+            A student-friendly guide designed to help first-year
+            students understand and navigate college life easily.
+        </p>
+
+        <p>
+            <strong>Quick Links:</strong>
+
+            <a href="#announcements">Announcements</a> |
+            <a href="#bring">Essentials</a> |
+            <a href="#locations">Locations</a> |
+            <a href="#library">Library</a> |
+            <a href="#canteen">Canteen</a> |
+            <a href="#exam">Exams</a>
+        </p>
+
+        <p>
+            <strong>Made by students, for students</strong>
+        </p>
+
+        <p>© 2026 Campus Survival Guide</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="topButton">Top</button>
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

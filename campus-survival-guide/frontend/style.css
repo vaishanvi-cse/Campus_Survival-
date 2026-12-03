@@ -1,0 +1,527 @@
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #182848, #4b6cb7);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #182848;
+}
+
+/* SEARCH */
+
+.search-container {
+    text-align: center;
+    padding: 15px;
+    background-color: #f4f7fb;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+#searchBar {
+    width: 70%;
+    max-width: 700px;
+    padding: 12px 18px;
+    border: 2px solid #294a91;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+#searchBar:focus {
+    border-color: #182848;
+}
+
+/* MAIN */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #294a91;
+    border-bottom: 2px solid #4b6cb7;
+    padding-bottom: 8px;
+}
+
+section h3 {
+    color: #333;
+}
+
+/* LISTS */
+
+ul,
+ol {
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #294a91;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f5fa;
+}
+
+tr:hover {
+    background-color: #e7eefc;
+}
+
+a {
+    color: #2454a6;
+}
+
+td a {
+    font-weight: bold;
+}
+
+/* MAP */
+
+.map-container {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 12px;
+}
+
+/* STATUS */
+
+.status-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background-color: #f3f6fb;
+    border-radius: 8px;
+    border-left: 5px solid #294a91;
+}
+
+.status-name {
+    font-weight: bold;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.open {
+    background-color: #dff0d8;
+    color: #216b2a;
+}
+
+.closed {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+/* ANNOUNCEMENTS */
+
+.announcement {
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 5px solid #294a91;
+    background-color: #f3f6fb;
+    border-radius: 8px;
+}
+
+.announcement h3 {
+    margin-top: 0;
+    color: #294a91;
+}
+
+.announcement-date {
+    font-size: 13px;
+    color: #666;
+    font-weight: bold;
+}
+
+/* CHECKLIST */
+
+#checklist label {
+    cursor: pointer;
+}
+
+#checklist input {
+    transform: scale(1.2);
+    margin-right: 8px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+#progressBox {
+    background-color: #e9eef8;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* FAQ */
+
+details {
+    background-color: #f3f6fb;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+summary {
+    font-weight: bold;
+    color: #294a91;
+}
+
+details p {
+    margin-bottom: 0;
+}
+
+/* BUTTON */
+
+button {
+    background-color: #294a91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #182848;
+}
+
+/* LOST AND FOUND */
+
+#lostfound form {
+    background-color: #f3f6fb;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#lostfound label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+#lostfound input,
+#lostfound textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#lostfound textarea {
+    resize: vertical;
+}
+
+#photo {
+    background-color: white;
+    cursor: pointer;
+}
+
+#photoPreview {
+    display: none;
+    margin-top: 15px;
+    max-width: 250px;
+    max-height: 250px;
+    border-radius: 10px;
+    border: 2px solid #294a91;
+    object-fit: cover;
+}
+
+#formMessage {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #dff0d8;
+    color: #245b20;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #182848;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #fff;
+}
+
+/* BACK TO TOP */
+
+#topButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background-color: #294a91;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    font-size: 14px;
+    z-index: 1000;
+}
+
+/* THEME BUTTON */
+
+#themeButton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+/* DARK THEME */
+
+body.dark-theme {
+    background-color: #000;
+    color: #fff;
+}
+
+body.dark-theme header {
+    background: #111;
+}
+
+body.dark-theme section {
+    background-color: #111;
+    color: #fff;
+    box-shadow: 0 3px 12px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme section h2 {
+    color: #fff;
+    border-bottom-color: #555;
+}
+
+body.dark-theme section h3 {
+    color: #fff;
+}
+
+body.dark-theme th {
+    background-color: #222;
+}
+
+body.dark-theme td {
+    border-color: #444;
+}
+
+body.dark-theme tr:nth-child(even) {
+    background-color: #191919;
+}
+
+body.dark-theme tr:hover {
+    background-color: #252525;
+}
+
+body.dark-theme a {
+    color: #fff;
+}
+
+body.dark-theme #progressBox {
+    background-color: #222;
+    color: #fff;
+}
+
+body.dark-theme details {
+    background-color: #191919;
+}
+
+body.dark-theme summary {
+    color: #fff;
+}
+
+body.dark-theme #lostfound form {
+    background-color: #191919;
+}
+
+body.dark-theme #lostfound input,
+body.dark-theme #lostfound textarea {
+    background-color: #000;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-theme #photo {
+    background-color: #000;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-theme footer {
+    background-color: #111;
+}
+
+body.dark-theme .search-container {
+    background-color: #000;
+}
+
+body.dark-theme #searchBar {
+    background-color: #111;
+    color: #fff;
+    border-color: #555;
+}
+
+body.dark-theme .status-box {
+    background-color: #191919;
+}
+
+body.dark-theme .announcement {
+    background-color: #191919;
+}
+
+body.dark-theme .announcement-date {
+    color: #bbb;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 13px;
+        display: block;
+        overflow-x: auto;
+    }
+
+    #themeButton {
+        position: static;
+        margin: 10px auto;
+        display: block;
+    }
+
+    #searchBar {
+        width: 95%;
+    }
+
+    .status-box {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+}
+
